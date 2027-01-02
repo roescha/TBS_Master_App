@@ -3,7 +3,7 @@
   "pe": 43.06,
   "eps": 30.81,
   "fpe": 26.07,
-  "peg": 1.2,
+  "peg": 1.19,
   "ps": 13.67,
   "revg": 38.6,
   "epsg": 16.3,
@@ -20,13 +20,13 @@
   "industry": "Drug Manufacturers - General",
   "secpe": 17.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "MSFT": {
   "pe": 23.87,
   "eps": 19.16,
   "fpe": 18.88,
-  "peg": 1.46,
+  "peg": 1.45,
   "ps": 9.8,
   "revg": 18.8,
   "epsg": 32.3,
@@ -43,13 +43,13 @@
   "industry": "Software - Infrastructure",
   "secpe": 27.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "AVGO": {
   "pe": 41.55,
   "eps": 9.31,
   "fpe": 12.56,
-  "peg": 0.96,
+  "peg": 0.94,
   "ps": 17.37,
   "revg": 96.7,
   "epsg": 84.5,
@@ -66,7 +66,7 @@
   "industry": "Semiconductors",
   "secpe": 27.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "NVDA": {
   "pe": 14.48,
@@ -89,7 +89,7 @@
   "industry": "Semiconductors",
   "secpe": 27.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "CRH": {
   "pe": 16.06,
@@ -112,7 +112,7 @@
   "industry": "Building Materials",
   "secpe": 16.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "RKLB": {
   "pe": "",
@@ -135,13 +135,13 @@
   "industry": "Aerospace & Defense",
   "secpe": 21.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "GLW": {
   "pe": 41.47,
   "eps": 2.47,
   "fpe": 22.51,
-  "peg": 2.16,
+  "peg": 2.12,
   "ps": 4.98,
   "revg": 18.4,
   "epsg": 56.0,
@@ -158,13 +158,13 @@
   "industry": "Electronic Components",
   "secpe": 27.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "ALAB": {
   "pe": 76.3,
   "eps": 2.53,
   "fpe": 26.59,
-  "peg": 0.72,
+  "peg": 0.71,
   "ps": 21.68,
   "revg": 153.7,
   "epsg": 98.0,
@@ -181,13 +181,13 @@
   "industry": "Semiconductors",
   "secpe": 27.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "CEG": {
   "pe": 21.48,
   "eps": 12.44,
   "fpe": 19.97,
-  "peg": 0.67,
+  "peg": 0.66,
   "ps": 2.74,
   "revg": 45.4,
   "epsg": 74.5,
@@ -204,11 +204,11 @@
   "industry": "Utilities - Independent Power Producers",
   "secpe": 17.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "HOOD": {
-  "pe": 32.39,
-  "eps": 2.16,
+  "pe": 32.24,
+  "eps": 2.17,
   "fpe": 22.13,
   "peg": 0.37,
   "ps": 12.4,
@@ -219,20 +219,20 @@
   "tmed": 110.0,
   "tlow": 59.0,
   "thigh": 170.0,
-  "tn": 32,
-  "epsrev": "flat",
+  "tn": 33,
+  "epsrev": "down",
   "margin": "",
   "evebitda": "",
   "sector": "Financial Services",
   "industry": "Capital Markets",
   "secpe": 14.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "ASTS": {
   "pe": "",
-  "eps": -2.12,
-  "fpe": -16.36,
+  "eps": -2.15,
+  "fpe": -16.49,
   "peg": "",
   "ps": 69.64,
   "revg": 187.1,
@@ -250,7 +250,7 @@
   "industry": "Communication Equipment",
   "secpe": 27.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "CBRS": {
   "pe": "",
@@ -273,13 +273,13 @@
   "industry": "Semiconductors",
   "secpe": 27.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  },
  "ORCL": {
   "pe": 18.95,
   "eps": 5.86,
   "fpe": 10.22,
-  "peg": 1.75,
+  "peg": 1.72,
   "ps": 4.48,
   "revg": 37.6,
   "epsg": -24.8,
@@ -296,6 +296,6 @@
   "industry": "Software - Infrastructure",
   "secpe": 27.0,
   "src": "yahoo quoteSummary; secpe = desk sector table",
-  "date": "2026-12-31"
+  "date": "2027-01-01"
  }
 }
